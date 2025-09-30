@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Grāmatu vērtēšana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+      <a href="index.html">Pievienot atsauksmi</a> | 
+      <a href="list.php">Skatīt atsauksmes</a>
+    </nav>
+    <hr>
+
+    <h1>Grāmatu vērtēšana</h1>
+    <form action="submit.php" method="POST">
+        <div>
+            <label for="name">Vārds :</label><br>
+            <input type="text" id="name" name="name" required><br>
+        </div>
+
+        <div>
+            <label for="surname">Uzvārds :</label><br>
+            <input type="text" id="surname" name="surname" required><br>
+        </div>
+
+        <div>
+            <label for="level">Līmenis :</label>
+            <select name="level" id="level" required>
+                <option value="1">Nelasāma</option>
+                <option value="2">Slikta</option>
+                <option value="3">Viduvēja</option>
+                <option value="4">Laba</option>
+                <option value="5">Lieliska</option>
+            </select>
+            <br>
+        </div>
+
+        <div>   
+            <label for="title">Nosaukums :</label><br>
+            <input type="text" id="title" name="title" required><br>
+        </div>
+
+        <div>
+            <label for="description">Apraksts :</label><br>
+            <textarea id="description" name="description" rows="4" required></textarea>
+        </div>
+
+        <button type="submit">Iesniegt</button>
+    </form>
+</body>
+</html>
